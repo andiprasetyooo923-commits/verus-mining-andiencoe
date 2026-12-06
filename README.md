@@ -1,147 +1,74 @@
 # ⛏️ VERUS MINING ANDI ENCOE
 
-A collection of **cryptocurrency mining tools** for **Android / Termux** and **Linux VPS**.
+A collection of cryptocurrency mining tools for **Android / Termux**.
 
-✅ **Created by:** ANDI ENCOE  
-✅ **Telegram:** t.me/AndiENCOE  
-✅ **License:** MIT License *(applies only to the original code created by ANDI ENCOE)*
+- **Created by:** ANDI ENCOE
+- **Telegram:** https://t.me/AndiENCOE
+- **Platform:** Android / Termux
+- **Main Algorithm:** VerusHash
 
 ---
 
-# 📂 AVAILABLE PROJECTS
+## 📂 AVAILABLE PROJECTS
 
 | Project | Platform | Description |
 |---------|----------|-------------|
-| 📱 **VERUSC** | Android / Termux | Verus Coin miner written in C |
-| 📱 **VERUSJS** | Android / Termux | Verus Coin miner using Node.js |
-| 📱 **VERUSPHP** | Android / Termux | PHP-based Verus Coin miner |
-| 📱 **VERUSPHYTHON** | Android / Termux | Python-based Verus Coin miner |
-| 📱 **VERUSSH / COEVRS** | Android / Termux | Bash launcher for VerusHash mining |
-| 🖥️ **VERUSVPS** | Linux VPS | Hellminer-based Verus Coin miner |
-| ⛏️ **Z-MINING-UNMINEABLE-OLDPHONE** | Android / Termux | RandomX CPU miner for old Android phones using XMRig |
-| ⛏️ **Z-MINING-UNMINEABLE** | Android / Termux | RandomX CPU miner for unMineable using XMRig |
-| ⛏️ **Z-UNMINIABLESH** | Android / Termux | Shell-based unMineable mining |
-| 🖥️ **Z-UnminieableVPS** | Linux VPS | RandomX CPU mining for unMineable using XMRig |
+| 📱 VERUSC | Android / Termux | Verus Coin (VRSC) CPU miner using C |
+| ⛏️ Z-MINING-UNMINEABLE-OLDPHONE | Android / Termux | RandomX CPU mining for older Android devices using XMRig |
+| ⛏️ Z-MINING-UNMINEABLE | Android / Termux | RandomX CPU mining for unMineable using XMRig |
 
-Each project contains its own **README.md** with installation and usage instructions.
+Each project contains its own README.md with installation, configuration, and usage instructions.
 
 ---
 
-# 📥 DOWNLOAD TERMUX
+## ⚙️ MINING ALGORITHM & TECHNOLOGY
 
-If you don't have **Termux** installed yet, download it here.
+### VERUSC - VerusHash
 
-**📦 Termux APK**
+The VERUSC project uses the VerusHash Proof-of-Work algorithm developed for Verus Coin (VRSC).
+
+**ARM Mining Implementation Reference:**
+
+- PrimoLab – Primo ARM Miner
+- ARM-native mining implementation and optimizations
+- NEON, PMULL, AES and AArch64 Assembly optimizations
+- VerusHash 2.2 and 2.3 support
+
+**Official Sources:**
+
+- https://github.com/PrimoLab/primo-arm-miner
+- https://primolab.dev/
+
+### UNMINEABLE - RandomX
+
+The unMineable projects use RandomX CPU mining technology.
+
+**Mining Software:**
+
+- XMRig
+- RandomX Proof-of-Work algorithm
+
+Official source:
+
+https://github.com/xmrig/xmrig
+
+---
+
+## 📥 DOWNLOAD TERMUX
+
+If you haven't installed Termux yet, download it here.
+
+**Termux APK:**
 
 https://sfile.co/qs62rLpT8d4
 
-After installing Termux, open the application and continue with the installation instructions for your selected project.
+After installing Termux, open the application and follow the installation instructions for your selected project.
 
 ---
 
-# 🚀 INSTALLATION
+## 🚀 INSTALLATION
 
 Clone this repository:
 
 ```bash
 git clone https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git
-```
-
-Enter the project directory:
-
-```bash
-cd verus-mining-andiencoe
-```
-
-Then open the folder of the mining project you want to use and follow the instructions in its **README.md**.
-
-Example:
-
-```bash
-cd ~/verus-mining-andiencoe/Z-MINING-UNMINEABLE-OLDPHONE
-```
-
----
-
-# 📁 PROJECT STRUCTURE
-
-```text
-verus-mining-andiencoe/
-├── VERUSC/
-├── VERUSJS/
-├── VERUSPHP/
-├── VERUSPHYTHON/
-├── VERUSSH/
-├── VERUSVPS/
-├── Z-MINING-UNMINEABLE-OLDPHONE/
-├── Z-MINING-UNMINEABLE/
-├── Z-UNMINIABLESH/
-├── Z-UnminieableVPS/
-├── LICENSE
-└── README.md
-```
-
----
-
-# ⚠️ DISCLAIMER
-
-Please use this project in accordance with the licenses and terms of the original source projects.
-
-All third-party mining software, binaries, source code, copyrights, and licenses remain the property of their respective developers and contributors.
-
-This repository does **not** claim ownership of any third-party mining software.
-
-Mining performance depends on your device, CPU, operating system, temperature, network connection, and mining pool conditions.
-
----
-
-# 📄 LICENSE
-
-The **MIT License** included in this repository applies **only** to the original scripts, documentation, and materials created by **ANDI ENCOE**.
-
-Third-party software included or referenced in this repository remains licensed under its respective original licenses.
-
----
-
-# 🙏 SPECIAL THANKS
-
-Special thanks to all original developers and contributors:
-
-- Christian Buchner
-- Christian H. (Chris84)
-- Tanguy Pruvot
-- Darktron
-- Oink70
-- zikyu7
-- Hellminer developers and contributors
-- XMRig developers and contributors
-
-❤️ Thank you for making these open-source mining projects possible.
-
----
-
-# ❤️ SUPPORT THE PROJECT
-
-If you would like to support the development and maintenance of this project, you can send **VRSC** to:
-
-```text
-RPDY7CtU9kanXYrugZ4a2N8Hr3kF3rzCUw
-```
-
-Thank you for your support! 🙏
-
----
-
-# 👤 CREATOR
-
-**ANDI ENCOE**
-
-**Telegram:** t.me/AndiENCOE
-
----
-
-# ⛏️ VERUS MINING ANDI ENCOE
-
-**Cryptocurrency Mining Tools for Android / Termux & Linux VPS**
-
-🚀 **Happy Mining!**
