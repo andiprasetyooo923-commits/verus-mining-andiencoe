@@ -1,103 +1,87 @@
-
 # ⛏️ VERUSC - Verus Coin Mining for Android / Termux
 
 Easy Verus Coin (VRSC) CPU Mining on **Android / Termux** using PRIMO ARM Miner.
 
 ✅ **Created by:** ANDI ENCOE  
-✅ **Telegram:** t.me/AndiENCOE
+✅ **Telegram:** https://t.me/AndiENCOE
 
 ---
 
 ## 📌 DEVELOPER INFORMATION
 
 - **Project:** VERUSC
+- **Version:** 2.2
 - **Algorithm:** VerusHash
 - **Mining Software:** PRIMO ARM Miner
 - **Platform:** Android / Termux
-- **Interface:** Bash Script
+- **Main Script:** Bash
+- **Manager:** C Language
+- **Compiler:** Clang
+- **Interface:** Interactive Terminal Menu
 - **Language:** Indonesian / English
 
 ---
 
 ## ✨ FEATURES
 
-- ✅ Easy setup and configuration
-- ✅ Automatic CPU detection
-- ✅ Adjustable CPU core usage
-- ✅ Automatic PRIMO ARM Miner installation
-- ✅ Multiple mining pool selection
-- ✅ Custom mining pool support
-- ✅ Wallet and worker configuration
-- ✅ Automatic configuration saving
-- ✅ Indonesian and English language support
-- ✅ Live Verus Coin (VRSC) price in USD and IDR
-- ✅ First-time verification system
-- ✅ Mining process control
-- ✅ Simple and interactive main menu
-- ✅ Automatic script startup
-- ✅ Lightweight and easy to use
+- Automatic installation of required packages.
+- Automatic installation of PRIMO ARM Miner.
+- Automatic C manager compilation.
+- First-time verification system.
+- Save mining configuration automatically.
+- Change VRSC wallet address.
+- Change worker name.
+- Select mining pool presets.
+- Add custom mining pool.
+- Adjust CPU core usage.
+- Display user and device information.
+- Display Verus Coin price in USD and IDR.
+- Display 24-hour price change.
+- Indonesian and English language support.
+- Auto Running when Termux opens.
+- Automatic menu selection number 1 to start mining.
 
 ---
 
-# 📥 DOWNLOAD TERMUX
+## 📥 DOWNLOAD TERMUX
 
-If you don't have **Termux** installed yet, download it here:
-
-**📦 Termux APK**
+Download Termux:
 
 https://sfile.co/qs62rLpT8d4
 
-After installing Termux, continue with the installation below.
-
 ---
 
-# 🚀 INSTALLATION
+## 📦 INSTALLATION
 
-Open **Termux** and run:
-
-### 1. Update packages
+Run the following commands in Termux:
 
 ```bash
 yes | pkg update && yes | pkg upgrade -y
-```
-
-### 2. Install required packages
-
-```bash
-pkg install git curl nano jq -y
-```
-
-### 3. Clone repository
-
-```bash
+pkg install git curl clang nano -y
 git clone https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git
-```
-
-### 4. Enter VERUSC
-
-```bash
 cd ~/verus-mining-andiencoe/VERUSC
-```
-
-### 5. Give permission
-
-```bash
 chmod +x verus
-```
-
-### 6. Start VERUSC
-
-```bash
 ./verus
 ```
 
-**Note:** On the first run, VERUSC will request verification and mining configuration. PRIMO ARM Miner will be installed automatically if it is not already available.
+### First Run
+
+On the first run:
+
+1. Complete the verification process.
+2. Enter the verification code.
+3. Enter your VRSC wallet address.
+4. Enter your worker name.
+5. Configure your mining pool.
+6. The configuration will be saved automatically.
+
+Required packages and PRIMO ARM Miner will be installed automatically when needed.
 
 ---
 
-## ⚡ RUN AGAIN
+## 🚀 RUN MINER AGAIN
 
-If the repository has already been downloaded:
+To open VERUSC again manually:
 
 ```bash
 cd ~/verus-mining-andiencoe/VERUSC
@@ -106,23 +90,34 @@ cd ~/verus-mining-andiencoe/VERUSC
 
 ---
 
-## 🔄 AUTO RUNNING
+## ⚡ AUTO RUNNING + AUTO START MINING
 
-Automatically start VERUSC every time Termux is opened.
+VERUSC supports automatic startup whenever Termux is opened.
+
+With this feature:
+
+- VERUSC starts automatically.
+- Menu option number **1 - MULAI MINING** is selected automatically.
+- Mining starts using the saved configuration.
+
+Add this command to enable Auto Running:
 
 ```bash
-echo 'cd ~/verus-mining-andiencoe/VERUSC && printf "1\n" | ./verus' >> ~/.bashrc >> ~/.bashrc
+echo 'cd ~/verus-mining-andiencoe/VERUSC && printf "1\n" | ./verus' >> ~/.bashrc
 ```
 
-Close and reopen Termux.
+After that, close Termux completely and open it again.
 
-**Note:** VERUSC will start automatically when Termux is opened. Select option 1 to start mining.
+**Important:**
 
----
+- Run this command only once.
+- Make sure your wallet and mining pool configuration are correct.
+- The automatic input sends the number 1 to the program.
+- If the program asks for another input before showing the menu, the automatic selection may need adjustment.
 
-## ❌ DISABLE AUTO RUNNING
+### Disable Auto Running
 
-Edit `.bashrc`:
+Open `.bashrc`:
 
 ```bash
 nano ~/.bashrc
@@ -131,64 +126,108 @@ nano ~/.bashrc
 Delete this line:
 
 ```bash
-cd ~/verus-mining-andiencoe/VERUSC && ./verus
+cd ~/verus-mining-andiencoe/VERUSC && printf "1\n" | ./verus
 ```
 
-Save the file.
-
-Check:
-
-```bash
-grep "VERUSC" ~/.bashrc
-```
-
-If nothing is displayed, auto running has been successfully disabled.
+Save the file and restart Termux.
 
 ---
 
-## 🛑 STOP MINING
+## 🎛️ MAIN MENU
 
-While mining is running, press:
+VERUSC provides 8 menu options:
 
 ```text
-CTRL + C
+================================
+          VERUSC MINER
+================================
+
+1. MULAI MINING
+2. UBAH WALLET + WORKER + POOL PRESET
+3. TAMBAH MANUAL POOL
+4. UBAH INTI CORE CPU
+5. TAMPIL INFO USER
+6. HARGA VERUS (COINGECKO)
+7. UBAH BAHASA (ID / EN)
+8. KELUAR
+
+PILIH MENU :
 ```
 
-Press CTRL + C once to stop mining.
+### Menu Description
 
-Press CTRL + C again to exit VERUSC.
+**1. MULAI MINING**
 
-You can also select option 5 from the main menu.
+Start Verus Coin mining using the saved wallet, worker, pool, and CPU core settings.
 
----
+**2. UBAH WALLET + WORKER + POOL PRESET**
 
-## 📋 MAIN MENU
+Change your VRSC wallet address, worker name, and select a pool preset.
 
-```text
-1. START MINING
-2. EDIT WALLET + WORKER + POOL
-3. CHANGE CPU CORE COUNT
-4. CHANGE LANGUAGE
-5. EXIT
-```
-
----
-
-## 🌐 DEFAULT POOLS
+Available presets:
 
 - Luckpool Asia
 - Vipor Asia
-- Custom Pool (Host + Port)
 
-### Default Pool Addresses
+**3. TAMBAH MANUAL POOL**
 
-**Luckpool Asia**
+Add a custom mining pool address.
+
+Supports:
+
+- `stratum+tcp://`
+- `stratum+ssl://`
+
+**4. UBAH INTI CORE CPU**
+
+Adjust the number of CPU cores used for mining.
+
+**5. TAMPIL INFO USER**
+
+Display:
+
+- Username
+- Device hostname
+- CPU architecture
+- VRSC wallet
+- Worker name
+- Mining pool
+- CPU core usage
+- Selected language
+- Verification status
+
+**6. HARGA VERUS (COINGECKO)**
+
+Display the latest available Verus Coin price:
+
+- USD price
+- IDR price
+- 24-hour price change
+
+Requires an internet connection and CoinGecko API availability.
+
+**7. UBAH BAHASA (ID / EN)**
+
+Change the interface language:
+
+- Indonesian
+- English
+
+**8. KELUAR**
+
+Exit VERUSC.
+
+---
+
+## 🌐 DEFAULT MINING POOLS
+
+### Luckpool Asia
 
 ```text
 stratum+tcp://ap.luckpool.net:3960
 ```
 
-**Vipor Asia**
+### Vipor Asia
 
 ```text
 stratum+tcp://sg.vipor.net:5040
@@ -196,112 +235,129 @@ stratum+tcp://sg.vipor.net:5040
 
 ---
 
-## 💰 LIVE VRSC PRICE
+## ⚙️ CONFIGURATION STORAGE
 
-VERUSC displays the latest available Verus Coin price:
+Mining configuration is saved automatically.
 
-- USD (US Dollar)
-- IDR (Indonesian Rupiah)
+Main directory:
 
-Price data provided by CoinGecko.
+```text
+~/primo_miner/
+```
 
-https://www.coingecko.com/
-
----
-
-## ⚙️ CONFIGURATION
-
-Mining configuration is automatically saved in:
+Configuration file:
 
 ```text
 ~/primo_miner/config.json
 ```
 
-Language configuration:
+Verification session:
 
 ```text
-~/primo_miner/lang.txt
+~/primo_miner/.verus_session
 ```
 
-Saved settings include:
+Saved configuration includes:
 
 - VRSC Wallet Address
 - Worker Name
 - Mining Pool
 - CPU Core Usage
+- Language Selection
 
 ---
 
-## ⛏️ MINING SOFTWARE
+## ⛏️ MINING ENGINE
 
 VERUSC uses **PRIMO ARM Miner** as its mining engine.
 
-Miner installation:
+Official project:
 
-https://primolab.dev/install.sh
+https://github.com/PrimoLab/primo-arm-miner
 
-Mining algorithm:
-
-**VerusHash**
-
-All mining operations are handled by PRIMO ARM Miner.
-
----
-
-## ⚠️ NOTES
-
-- Use a valid VRSC wallet.
-- Ensure a stable internet connection.
-- Leave at least one CPU core free for better stability.
-- Stop mining if the phone becomes excessively hot.
-- Monitor battery temperature during mining.
-- Disable battery optimization for Termux if necessary.
-- Mining performance depends on your device's CPU.
-
----
-
-## 📚 SOURCE & ACKNOWLEDGEMENTS
-
-VERUSC uses **PRIMO ARM Miner** as its mining engine.
-
-Miner developer:
-
-**PRIMOLAB**
+Website:
 
 https://primolab.dev/
 
-Special thanks to PrimoLab and all contributors.
+Installer:
 
-This project simplifies the installation and configuration process for Android / Termux.
+https://primolab.dev/install.sh
+
+VERUSC provides the installation, configuration, and management interface for mining.
 
 ---
 
-## 💰 SUPPORT THE PROJECT
+## 🛑 STOP MINING
 
-Donate VRSC:
+Press:
+
+```text
+CTRL + C
+```
+
+The script handles the stop signal, terminates the mining process, and exits.
+
+To start again, open Termux and run:
+
+```bash
+cd ~/verus-mining-andiencoe/VERUSC
+./verus
+```
+
+---
+
+## ⚠️ IMPORTANT NOTES
+
+- Mining performance depends on your Android device and CPU.
+- Mining may increase device temperature.
+- Use an appropriate CPU core setting.
+- Keep your internet connection stable.
+- Monitor battery temperature and device condition.
+- CoinGecko price information requires internet access.
+- Custom pools must use a valid Stratum address.
+
+---
+
+## 👨‍💻 CREDITS
+
+Special thanks to:
+
+- **PrimoLab** - PRIMO ARM Miner.
+- **Verus Developers** - Verus Coin and VerusHash ecosystem.
+- **Open Source Community** - Contributions and development.
+
+---
+
+## 📜 LICENSE
+
+This project may contain or use third-party software.
+
+Each third-party component remains subject to its own license.
+
+The license of VERUSC does not override the licenses of its dependencies.
+
+---
+
+## 💰 DONATION
+
+Support the development of VERUSC:
+
+**VRSC Wallet:**
 
 ```text
 RPDY7CtU9kanXYrugZ4a2N8Hr3kF3rzCUw
 ```
 
-Thank you for your support.
-
 ---
 
-## ⚠️ DISCLAIMER
-
-Please use this project in accordance with the licenses and terms of the original software.
-
-All third-party software remains the property of its respective authors.
-
-Mining cryptocurrency consumes CPU resources, battery power, and electricity. Use this project at your own risk.
-
----
-
-## 👤 CREATOR
+## ❤️ DEVELOPER
 
 **ANDI ENCOE**
 
-**Telegram:** t.me/AndiENCOE
+Telegram:
 
-⛏️ **Easy Verus Coin Mining on Android / Termux**
+https://t.me/AndiENCOE
+
+Thank you for supporting this project!
+
+**Happy Mining! ⛏️**
