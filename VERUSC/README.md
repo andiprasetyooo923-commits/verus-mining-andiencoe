@@ -57,8 +57,7 @@ Open **Termux** and run:
 
 ### 1. Update packages
 
-```bash
-pkg update && pkg upgrade -y
+```yes | pkg update && yes | pkg upgrade -y
 ```
 
 ### 2. Install required packages
