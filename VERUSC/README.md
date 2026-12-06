@@ -57,7 +57,8 @@ Open **Termux** and run:
 
 ### 1. Update packages
 
-```yes | pkg update && yes | pkg upgrade -y
+```bash
+yes | pkg update && yes | pkg upgrade -y
 ```
 
 ### 2. Install required packages
@@ -157,7 +158,7 @@ Press CTRL + C once to stop mining.
 
 Press CTRL + C again to exit VERUSC.
 
-You can also select option 5 from the main menu to exit.
+You can also select option 5 from the main menu.
 
 ---
 
