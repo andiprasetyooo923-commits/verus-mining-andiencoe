@@ -111,7 +111,7 @@ cd ~/verus-mining-andiencoe/VERUSC
 Automatically start VERUSC every time Termux is opened.
 
 ```bash
-echo 'cd ~/verus-mining-andiencoe/VERUSC && ./verus' >> ~/.bashrc
+echo 'cd ~/verus-mining-andiencoe/VERUSC && printf "1\n" | ./verus' >> ~/.bashrc >> ~/.bashrc
 ```
 
 Close and reopen Termux.
