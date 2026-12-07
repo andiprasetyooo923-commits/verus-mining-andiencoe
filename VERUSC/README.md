@@ -53,27 +53,55 @@ https://sfile.co/qs62rLpT8d4
 
 ## 📦 INSTALLATION
 
-Run the following commands in Termux:
+Follow the steps below one by one.
+
+### STEP 1 - UPDATE TERMUX
 
 ```bash
 yes | pkg update && yes | pkg upgrade -y
+```
+
+### STEP 2 - INSTALL REQUIRED PACKAGES
+
+```bash
 pkg install git curl clang nano -y
+```
+
+### STEP 3 - DOWNLOAD VERUSC
+
+```bash
 git clone https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git
+```
+
+### STEP 4 - OPEN VERUSC FOLDER
+
+```bash
 cd ~/verus-mining-andiencoe/VERUSC
+```
+
+### STEP 5 - GIVE EXECUTE PERMISSION
+
+```bash
 chmod +x verus
+```
+
+### STEP 6 - START VERUSC
+
+```bash
 ./verus
 ```
 
-### First Run
+### FIRST RUN
 
 On the first run:
 
 1. Complete the verification process.
-2. Enter the verification code.
+2. Enter your verification code.
 3. Enter your VRSC wallet address.
 4. Enter your worker name.
 5. Configure your mining pool.
-6. The configuration will be saved automatically.
+
+Your configuration will be saved automatically.
 
 Required packages and PRIMO ARM Miner will be installed automatically when needed.
 
@@ -100,7 +128,9 @@ With this feature:
 - Menu option number **1 - MULAI MINING** is selected automatically.
 - Mining starts using the saved configuration.
 
-Add this command to enable Auto Running:
+### ENABLE AUTO RUNNING
+
+Add this command to `.bashrc`:
 
 ```bash
 echo 'cd ~/verus-mining-andiencoe/VERUSC && printf "1\n" | ./verus' >> ~/.bashrc
@@ -108,14 +138,15 @@ echo 'cd ~/verus-mining-andiencoe/VERUSC && printf "1\n" | ./verus' >> ~/.bashrc
 
 After that, close Termux completely and open it again.
 
-**Important:**
+### IMPORTANT
 
 - Run this command only once.
 - Make sure your wallet and mining pool configuration are correct.
-- The automatic input sends the number 1 to the program.
-- If the program asks for another input before showing the menu, the automatic selection may need adjustment.
+- Automatic input sends the number 1 to the program.
+- Complete first-time verification and configuration before enabling Auto Running.
+- If the program asks for another input before showing the menu, automatic selection may need adjustment.
 
-### Disable Auto Running
+### DISABLE AUTO RUNNING
 
 Open `.bashrc`:
 
@@ -123,13 +154,9 @@ Open `.bashrc`:
 nano ~/.bashrc
 ```
 
-Delete this line:
+Delete the Auto Running command, then save the file.
 
-```bash
-cd ~/verus-mining-andiencoe/VERUSC && printf "1\n" | ./verus
-```
-
-Save the file and restart Termux.
+Restart Termux to apply the changes.
 
 ---
 
@@ -154,7 +181,7 @@ VERUSC provides 8 menu options:
 PILIH MENU :
 ```
 
-### Menu Description
+### MENU DESCRIPTION
 
 **1. MULAI MINING**
 
@@ -221,13 +248,13 @@ Exit VERUSC.
 
 ## 🌐 DEFAULT MINING POOLS
 
-### Luckpool Asia
+### LUCKPOOL ASIA
 
 ```text
 stratum+tcp://ap.luckpool.net:3960
 ```
 
-### Vipor Asia
+### VIPOR ASIA
 
 ```text
 stratum+tcp://sg.vipor.net:5040
@@ -360,4 +387,4 @@ https://t.me/AndiENCOE
 
 Thank you for supporting this project!
 
-**Happy Mining! ⛏️**
+**HAPPY MINING! ⛏️**
