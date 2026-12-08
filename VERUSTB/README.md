@@ -1,25 +1,26 @@
-⛏️ VERUS STB - Verus Coin Mining for Linux STB
+
+## ⛏️ VERUS STB - Verus Coin Mining for Linux STB
 
 Easy Verus Coin (VRSC) CPU Mining on Linux STB using PRIMO ARM Miner.
 
-Created by: ANDI ENCOE
-Telegram: https://t.me/AndiENCOE
+**Created by:** ANDI ENCOE  
+**Telegram:** https://t.me/AndiENCOE
 
 ---
 
-📌 DEVELOPER INFORMATION
+## 📌 DEVELOPER INFORMATION
 
-- Project: VERUS STB
-- Algorithm: VerusHash
-- Mining Software: PRIMO ARM Miner
-- Platform: Linux STB
-- Architecture: ARM64
-- Programming Language: C
-- Executable File: "verustb"
+- **Project:** VERUS STB
+- **Algorithm:** VerusHash
+- **Mining Software:** PRIMO ARM Miner
+- **Platform:** Linux STB
+- **Architecture:** ARM64
+- **Programming Language:** C
+- **Executable File:** `verustb`
 
 ---
 
-✨ FEATURES
+## ✨ FEATURES
 
 - Automatic package installation
 - PRIMO ARM Miner support
@@ -37,31 +38,33 @@ Telegram: https://t.me/AndiENCOE
 
 ---
 
-📱 REQUIREMENTS
+## 📱 REQUIREMENTS
 
 - Linux STB
 - Compatible ARM64 architecture
 - Debian / Ubuntu / Armbian
-- "apt-get" package manager
+- `apt-get` package manager
 - Internet connection
 - Root access or sudo permission
 
-Note: The "verustb" executable is already provided in this repository. No need to install Clang or GCC or compile the source code.
+**Note:** The `verustb` executable is already provided in this repository. No need to install Clang or GCC or compile the source code.
 
 ---
 
-🚀 INSTALLATION GUIDE
+## 🚀 INSTALLATION GUIDE
 
-STEP 1 - Update System Packages
+Follow these steps in order to install and run VERUS STB.
 
-Update the package repository:
+### STEP 1 - Update System Packages
 
+```bash
 apt-get update
+apt-get upgrade -y
+```
 
-STEP 2 - Install Required Packages
+### STEP 2 - Install Required Packages
 
-Install the required Linux utilities:
-
+```bash
 DEBIAN_FRONTEND=noninteractive apt-get install -y \
 git \
 curl \
@@ -77,64 +80,82 @@ binutils \
 tar \
 gzip \
 xz-utils
+```
 
 These packages provide common system utilities, download tools, certificate support, and file-management commands.
 
-STEP 3 - Check STB Architecture
+### STEP 3 - Check STB Architecture
 
-Check your STB architecture:
-
+```bash
 uname -m
+```
 
-For ARM64 devices, the expected output is:
+Expected output for ARM64:
 
+```bash
 aarch64
+```
 
 Check system information:
 
+```bash
 uname -a
+```
 
-STEP 4 - Clone Repository
+**Important:** Make sure your STB supports the executable architecture.
 
+### STEP 4 - Clone Repository
+
+```bash
+cd ~
 git clone https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git
+```
 
-STEP 5 - Enter Repository
+### STEP 5 - Enter VERUSTB Folder
 
-cd ~/verus-mining-andiencoe
+```bash
+cd ~/verus-mining-andiencoe/VERUSTB
+```
 
-STEP 6 - Enter VERUSTB Folder
+### STEP 6 - Give Execute Permission
 
-cd VERUSTB
-
-STEP 7 - Give Execute Permission
-
+```bash
 chmod +x verustb
+```
 
-STEP 8 - Alternative Permission Fix
+### STEP 7 - Alternative Permission Fix
 
-If "chmod +x verustb" does not work on your STB, try these alternatives one by one.
+If `chmod +x verustb` does not work on your STB, try these alternatives one by one.
 
-Option 1 - BusyBox
+**Option 1 - BusyBox**
 
+```bash
 busybox chmod 755 verustb
+```
 
-Option 2 - System chmod
+**Option 2 - System chmod**
 
+```bash
 /bin/chmod 755 verustb
+```
 
-Option 3 - Check file permissions
+**Option 3 - Check file permissions**
 
+```bash
 ls -l verustb
+```
 
-STEP 9 - Run Miner
+**Important:** If all chmod commands fail, check whether the filesystem is mounted with `noexec`. A `noexec` filesystem does not allow executable files to run, even when their permissions are correct.
 
+### STEP 8 - Run Miner
+
+```bash
 ./verustb
-
-Important: If all chmod commands fail, check whether the filesystem is mounted with "noexec". A "noexec" filesystem does not allow executable files to run, even when their permissions are correct.
+```
 
 ---
 
-🔐 FIRST RUN VERIFICATION
+## 🔐 FIRST RUN VERIFICATION
 
 On the first run:
 
@@ -149,19 +170,49 @@ After successful verification, you can start mining.
 
 ---
 
-▶️ RUN AGAIN
+## ▶️ RUN AGAIN
 
 After installation, simply run:
 
+```bash
 cd ~/verus-mining-andiencoe/VERUSTB
 ./verustb
+```
 
 ---
 
-🖥️ MAIN MENU
+## 🔄 UPDATE VERUS STB
+
+To download the latest repository changes:
+
+```bash
+cd ~/verus-mining-andiencoe
+git pull
+```
+
+Then run:
+
+```bash
+cd ~/verus-mining-andiencoe/VERUSTB
+chmod +x verustb
+./verustb
+```
+
+**Note:** Existing configuration is stored separately in:
+
+```bash
+~/.local/share/.vrsc_stb_runtime/
+```
+
+Do not delete this directory if you want to preserve your configuration.
+
+---
+
+## 🖥️ MAIN MENU
 
 The program provides the following menu:
 
+```text
 1. MULAI MINING
 2. UBAH WALLET / WORKER / POOL PRESET
 3. TAMBAH MANUAL POOL
@@ -172,36 +223,47 @@ The program provides the following menu:
 8. KELUAR
 
 PILIHANMU :
+```
 
 ---
 
-🌐 DEFAULT MINING POOLS
+## 🌐 DEFAULT MINING POOLS
 
-Luckpool Asia
+### Luckpool Asia
 
+```text
 stratum+tcp://ap.luckpool.net:3960
+```
 
-Vipor Asia
+### Vipor Asia
 
+```text
 stratum+tcp://sg.vipor.net:5040
+```
 
 You can also add a custom mining pool through the program menu.
 
 ---
 
-⚙️ CONFIGURATION
+## ⚙️ CONFIGURATION
 
 Configuration files are automatically saved in:
 
+```bash
 ~/.local/share/.vrsc_stb_runtime/
+```
 
-Main configuration:
+**Main configuration:**
 
+```bash
 ~/.local/share/.vrsc_stb_runtime/config.json
+```
 
-Verification session:
+**Verification session:**
 
+```bash
 ~/.local/share/.vrsc_stb_runtime/.verus_session
+```
 
 The program stores:
 
@@ -214,74 +276,87 @@ The program stores:
 
 ---
 
-🔄 AUTO START MINING
+## 🔄 AUTO START MINING
 
 You can configure the miner to start automatically when Linux boots using cron.
 
-Open the cron editor:
+**Open the cron editor:**
 
+```bash
 crontab -e
+```
 
 Add this example:
 
+```bash
 @reboot /path/to/verustb >> /root/verus_stb.log 2>&1
+```
 
-Replace "/path/to/verustb" with the actual executable path.
+Replace `/path/to/verustb` with the actual executable path.
 
-Check cron service:
+**Check cron service:**
 
+```bash
 systemctl status cron 2>/dev/null || service cron status 2>/dev/null
+```
 
 Auto-start must be configured manually.
 
 ---
 
-⛏️ MINING ENGINE
+## ⛏️ MINING ENGINE
 
 VERUS STB uses PRIMO ARM Miner as its mining engine.
 
-PRIMO ARM Miner:
+**PRIMO ARM Miner:**
 
 - GitHub: https://github.com/PrimoLab/primo-arm-miner
 - Website: https://primolab.dev/
 - Installer: https://primolab.dev/install.sh
 
-Check miner availability:
+**Check miner availability:**
 
+```bash
 command -v primo-arm-miner
+```
 
-Example mining command:
+**Example mining command:**
 
+```bash
 primo-arm-miner -a verus -o POOL -u WALLET.WORKER -p c=VRSC -t CORE
+```
 
 ---
 
-🛑 STOP MINING
+## 🛑 STOP MINING
 
 To stop mining, press:
 
+```text
 CTRL + C
+```
 
 ---
 
-⚠️ TROUBLESHOOTING
+## ⚠️ TROUBLESHOOTING
 
-Problem| Solution
-Permission denied| Try "busybox chmod 755 verustb"
-chmod command unavailable| Try "/bin/chmod 755 verustb"
-Executable not found| Check the executable location
-Exec format error| Check STB architecture compatibility
-No such file or directory| Check executable and required libraries
-Miner not found| Check PRIMO ARM Miner installation
-Connection failed| Check internet and pool address
-Verification failed| Check verification code
-Mining not starting| Check wallet and CPU core settings
-Package installation failed| Check internet and apt repositories
-Permission still denied| Check filesystem mount options, especially "noexec"
+| Problem | Solution |
+|---|---|
+| Permission denied | Try `busybox chmod 755 verustb` |
+| chmod command unavailable | Try `/bin/chmod 755 verustb` |
+| Executable not found | Check the executable location |
+| Exec format error | Check STB architecture compatibility |
+| No such file or directory | Check executable and required libraries |
+| Miner not found | Check PRIMO ARM Miner installation |
+| Connection failed | Check internet and pool address |
+| Verification failed | Check verification code |
+| Mining not starting | Check wallet and CPU core settings |
+| Package installation failed | Check internet and apt repositories |
+| Permission still denied | Check filesystem mount options, especially `noexec` |
 
 ---
 
-📌 IMPORTANT NOTES
+## 📌 IMPORTANT NOTES
 
 - Designed for compatible Linux STB devices.
 - ARM64 architecture is recommended.
@@ -299,34 +374,36 @@ Permission still denied| Check filesystem mount options, especially "noexec"
 
 ---
 
-🙏 CREDITS
+## 🙏 CREDITS
 
-- Developer: ANDI ENCOE
-- Mining Engine: PRIMO ARM Miner
-- Coin: Verus (VRSC)
-- Community: Open Source Community
+- **Developer:** ANDI ENCOE
+- **Mining Engine:** PRIMO ARM Miner
+- **Coin:** Verus (VRSC)
+- **Community:** Open Source Community
 
 ---
 
-💰 DONATION
+## 💰 DONATION
 
 Support the development of VERUS STB:
 
-VRSC Wallet:
+**VRSC Wallet:**
 
+```text
 RPDY7CtU9kanXYrugZ4a2N8Hr3kF3rzCUw
+```
 
 ---
 
-📞 CONTACT DEVELOPER
+## 📞 CONTACT DEVELOPER
 
-ANDI ENCOE
+**ANDI ENCOE**
 
 Telegram: https://t.me/AndiENCOE
 
 ---
 
-📄 LICENSE
+## 📄 LICENSE
 
 MIT License
 
