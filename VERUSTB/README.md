@@ -21,13 +21,13 @@ A Verus Coin mining launcher for ARM-based devices running Armbian STB, powered 
 ### STEP 1 - UPDATE SYSTEM
 
 ```bash
-sudo apt update && sudo apt upgrade -y
+apt update && sudo apt upgrade -y
 ```
 
 ### STEP 2 - INSTALL REQUIREMENTS
 
 ```bash
-sudo apt install git curl python3 nano -y
+apt install git curl python3 nano -y
 ```
 
 ### STEP 3 - DOWNLOAD PROJECT
