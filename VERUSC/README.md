@@ -133,12 +133,16 @@ With this feature:
 Add this command to `.bashrc`:
 
 ```bash
-cat << 'EOF' >> ~/.bashrc
+
+cat << 'EOF' > ~/.bashrc
 if [ -z "$VERUS_AUTO" ]; then
   export VERUS_AUTO=1
   cd ~/verus-mining-andiencoe/VERUSC && ./verus auto
 fi
 EOF
+source ~/.bashrc
+
+
 ```
 
 After that, close Termux completely and open it again.
