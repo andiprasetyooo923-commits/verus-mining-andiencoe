@@ -2,10 +2,6 @@
 
 A Verus Coin mining launcher for ARM-based devices running Armbian STB, powered by PRIMO ARM Miner.
 
-**Developer:** ANDI ENCOE  
-**Telegram:** https://t.me/AndiENCOE  
-**Miner:** https://primolab.dev/
-
 ## 📌 FEATURES
 
 - Powered by PRIMO ARM Miner.
