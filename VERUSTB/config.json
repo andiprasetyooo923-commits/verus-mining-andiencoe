@@ -1,0 +1,16 @@
+{
+  "algo": "verus",
+  "user": "RPDY7CtU9kanXYrugZ4a2N8Hr3kF3rzCUw.andi",
+  "pass": "solo",
+  "threads": 4,
+  "api-bind": "127.0.0.1:4068",
+  "timeout": 180,
+  "retry-pause": 15,
+  "pools": [
+    {
+      "name": "andi",
+      "url": "stratum+tcp://ap.luckpool.net:3960",
+      "disabled": 0
+    }
+  ]
+}
