@@ -267,11 +267,11 @@ sudo systemctl disable verustb
 
 ## 📌 DEVELOPER INFORMATION
 
-**Project:** VERUSTB  
-**Developer:** ANDI ENCOE  
-**Telegram:** https://t.me/AndiENCOE
-
-**Powered by PRIMO ARM Miner**
+**POWORED by PRIMO ARM Miner**
 
 Website: https://primolab.dev/  
 GitHub: https://github.com/PrimoLab/primo-arm-miner
+
+Project: VERUSTB
+Developer: ANDI ENCOE
+Telegram: https://t.me/AndiENCOE
