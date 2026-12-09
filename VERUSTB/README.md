@@ -47,6 +47,15 @@ cd ~/verus-mining-andiencoe/VERUSTB
 ```bash
 chmod +x mine.sh
 ```
+### STEP 6 - RUNING
+
+```bash
+./mine.sh
+```
+
+
+
+
 
 ## ⚙️ CONFIGURATION
 
