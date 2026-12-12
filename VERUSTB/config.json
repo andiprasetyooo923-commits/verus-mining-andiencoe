@@ -1,7 +1,7 @@
 {
   "algo": "verus",
   "url": "stratum+tcp://ap.luckpool.net:3960",
-  "user": "RPDY7CtU9kanXYrugZ4a2N8Hr3kF3rzCUw.andi",
+  "user": "RRDjJvaLV67QT3Aopp3w1ty8bf2Zdjf8et.andi",
   "pass": "solo",
   "threads": 4,
   "api-bind": "127.0.0.1:4068"
