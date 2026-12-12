@@ -381,7 +381,7 @@ Support the development of VERUSC:
 **VRSC Wallet:**
 
 ```text
-RPDY7CtU9kanXYrugZ4a2N8Hr3kF3rzCUw
+RRDjJvaLV67QT3Aopp3w1ty8bf2Zdjf8et
 ```
 
 ---
